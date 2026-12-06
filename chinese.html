@@ -298,6 +298,7 @@
         <span class="research-tag" data-filter="all">全部</span>
         <span class="research-tag" data-filter="multimodal-llms">多模态大模型</span>
         <span class="research-tag" data-filter="reasoning-model">推理模型</span>
+        <span class="research-tag" data-filter="post-training">Post-training</span>
         <span class="research-tag" data-filter="diffusion-models">扩散模型</span>
         <span class="research-tag" data-filter="video-synthesis">视频生成</span>
         <span class="research-tag" data-filter="neural-rendering">神经渲染</span>
@@ -320,6 +321,20 @@
         // To modify author highlighting, add "Ruobing Zheng" to the authors list and use lowercase "ruobing zheng" in selfAuthor
 
         const papersData = [
+            {
+                title: "PMOPD: Task Ordering, Cycling, and Parameter-Update Subspace Protection in Multi-Teacher On-Policy Distillation",
+                authors: ["Youzhi Liu", "Ruobing Zheng", "Boyuan Tong", "Tianqi Li", "Pingqi Li", "Hanbo Bi", "Yi Yuan", "Jingdong Chen"],
+                selfAuthor: "Ruobing Zheng",
+                corresponding: [1],
+                first: [],
+                venue: "arXiv:2609.34605",
+                arxiv: "https://arxiv.org/abs/2609.34605",
+                github: "https://github.com/ant-research/PMOPD",
+                project: "https://digital-avatar.github.io/ai/PMOPD/",
+                tags: [],
+                image: "img/pmopd.webp",
+                imageLink: "https://digital-avatar.github.io/ai/PMOPD/asserts/figure1.png"
+            },
         {
                 title: "Dual Tuning for Reasoning Efficacy-Driven Data Curation in Multimodal LLM Training",
                 authors: ["Ruobing Zheng", "Tianqi Li", "Jianing Li", "Qingpei Guo", "Yi Yuan", "Jingdong Chen"],
@@ -330,7 +345,7 @@
                 arxiv: "https://arxiv.org/abs/2603.04415",
                 github: null,
                 project: "https://digital-avatar.github.io/ai/ThinkingBoundary/",
-                tags: ["multimodal-llms", "reasoning-model"],
+                tags: ["multimodal-llms", "reasoning-model", "post-training"],
                 image: "img/thinkingboundary.jpg",
                 imageLink: "https://raw.githubusercontent.com/digital-avatar/digital-avatar.github.io/main/ai/ThinkingBoundary/asserts/fig/scatter_plot_final_manual.png"
             },
@@ -362,7 +377,7 @@
                 github: "https://github.com/antgroup/HumanSense",
                 model: "https://huggingface.co/antgroup/HumanSense_Omni_Reasoning",
                 project: "https://digital-avatar.github.io/ai/HumanSense/",
-                tags: ["multimodal-llms", "reasoning-model"],
+                tags: ["multimodal-llms", "reasoning-model", "post-training"],
                 image: "img/humansense.jpg",
                 imageLink: "https://raw.githubusercontent.com/digital-avatar/digital-avatar.github.io/main/ai/HumanSense/asserts/figure5.png"
             },
@@ -377,7 +392,7 @@
                 github: "https://github.com/inclusionAI/M2-Reasoning",
                 model: "https://huggingface.co/inclusionAI/M2-Reasoning",
                 project: "https://github.com/inclusionAI/M2-Reasoning",
-                tags: ["multimodal-llms", "reasoning-model"],
+                tags: ["multimodal-llms", "reasoning-model", "post-training"],
                 image: "img/m2reasoning.jpg",
                 imageLink: "https://raw.githubusercontent.com/inclusionAI/M2-Reasoning/main/assets/teaser.png"
             },
@@ -458,6 +473,7 @@
         const tagNames = {
             "multimodal-llms": "多模态大模型",
             "reasoning-model": "推理模型",
+            "post-training": "Post-training",
             "diffusion-models": "扩散模型",
             "video-synthesis": "视频生成",
             "neural-rendering": "神经渲染"
